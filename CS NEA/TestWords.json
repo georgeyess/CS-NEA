@@ -1,0 +1,15 @@
+{
+  "setName": "testSet7",
+  "topic": "testTopic7",
+  "level": "ALevel",
+  "cards": [
+    { "front": "the the the the Inadequate", "back": "50" },
+    { "front": "front two some extra words", "back": "back two some extra words" },
+    { "front": "front three with more content here", "back": "back three with more content here" },
+    { "front": "front four additional words for testing", "back": "back four additional words for testing" },
+    { "front": "front five even more words to test", "back": "back five even more words to test" },
+    { "front": "front six a bit of extra text", "back": "back six a bit of extra text" },
+    { "front": "front seven more words added here", "back": "back seven more words added here" },
+    { "front": "front eight final test card text", "back": "back eight final test card text" }
+  ]
+}

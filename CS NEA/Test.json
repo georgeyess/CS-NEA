@@ -1,0 +1,15 @@
+{
+  "setName": "testSet1",
+  "topic": "testTopic1",
+  "level": "ALevel",
+  "cards": [
+    { "front": "front1", "back": "back1" },
+    { "front": "front2", "back": "back2" },
+    { "front": "front3", "back": "back3" },
+    { "front": "front4", "back": "back4" },
+    { "front": "front5", "back": "back5" },
+    { "front": "front6", "back": "back6" },
+    { "front": "front7", "back": "back7" },
+    { "front": "front8", "back": "back8" }
+  ]
+}
